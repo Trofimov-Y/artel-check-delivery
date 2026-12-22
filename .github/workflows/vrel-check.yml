@@ -1,0 +1,14 @@
+name: vrel check
+on:
+  pull_request:
+    branches: [vrel/main]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 8
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 20 && echo "the tests fail" && exit 1
