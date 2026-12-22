@@ -6,4 +6,4 @@ release:
   targets:
     - github: s5r-tag.yml
     - github: s5r-both.yml
-intro: Checked by the releases zone 1797916672268.
+intro: Checked by the releases zone 1797916792818.
