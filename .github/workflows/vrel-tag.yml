@@ -1,7 +1,7 @@
 name: Deploy on the tag
 on:
   push:
-    tags: ['vrel-*']
+    tags: ['vrul-*']
 jobs:
   deploy:
     runs-on: ubuntu-latest

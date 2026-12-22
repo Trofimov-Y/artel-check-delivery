@@ -1,8 +1,6 @@
 release:
-  via: pull-request
   version:
     files: [pubspec.yaml]
-  tag: "vrel-{version}"
+  tag: "vrul-{version}"
   targets:
     - github: vrel-tag.yml
-    - github: vrel-both.yml
