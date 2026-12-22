@@ -1,7 +1,7 @@
-name: vrel check
+name: rfix check
 on:
   pull_request:
-    branches: [vrel/rules]
+    branches: [rfix/rules]
 jobs:
   build:
     runs-on: ubuntu-latest

@@ -1,6 +1,6 @@
 release:
   version:
     files: [pubspec.yaml]
-  tag: "vrul-{version}"
+  tag: "rfix-{version}"
   targets:
-    - github: vrel-tag.yml
+    - github: rfix-tag.yml
