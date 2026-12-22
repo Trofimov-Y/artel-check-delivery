@@ -1,0 +1,6 @@
+release:
+  version:
+    files: [pubspec.yaml]
+  tag: "live-{version}"
+  targets:
+    - { script: "echo released $ARTEL_VERSION", name: Say it }
