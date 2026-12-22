@@ -4,3 +4,4 @@ release:
   tag: "vrul-{version}"
   targets:
     - github: vrel-tag.yml
+intro: Checked by the validator 1797919926688.
