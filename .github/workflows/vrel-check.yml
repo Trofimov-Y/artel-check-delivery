@@ -6,4 +6,4 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 5
+      - run: sleep 5 && echo "2 tests failed" && exit 1
