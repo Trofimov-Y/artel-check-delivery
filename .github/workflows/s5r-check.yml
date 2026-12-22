@@ -1,0 +1,9 @@
+name: s5r check
+on:
+  pull_request:
+    branches: [s5r/main]
+jobs:
+  ios-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 60

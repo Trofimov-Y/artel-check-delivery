@@ -1,0 +1,9 @@
+name: Deploy on the tag
+on:
+  push:
+    tags: ['rel-*']
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "deploy $GITHUB_REF_NAME"

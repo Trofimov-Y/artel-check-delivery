@@ -1,0 +1,8 @@
+release:
+  via: pull-request
+  version:
+    files: [pubspec.yaml]
+  tag: "rel-{version}"
+  targets:
+    - github: s5r-tag.yml
+    - github: s5r-both.yml
